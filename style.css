@@ -1,0 +1,117 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: #0f0f0f;
+  color: #fff;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+header {
+  background: #141414;
+  padding: 30px 20px;
+  text-align: center;
+  border-bottom: 2px solid #e50914;
+}
+
+header h1 { font-size: 2.5rem; color: #e50914; }
+header p { color: #aaa; margin: 5px 0 20px; }
+
+#searchInput {
+  padding: 10px 16px;
+  width: 300px;
+  border-radius: 6px;
+  border: none;
+  background: #222;
+  color: #fff;
+  font-size: 1rem;
+}
+
+button {
+  padding: 10px 20px;
+  background: #e50914;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  margin-left: 10px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+button:hover { background: #b0060f; }
+
+#trending { padding: 30px 20px; }
+#trending h2 { margin-bottom: 20px; font-size: 1.5rem; }
+
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 20px;
+}
+
+.movie-card {
+  background: #1a1a1a;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.movie-card:hover { transform: scale(1.05); }
+
+.movie-card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+
+.movie-card .info {
+  padding: 10px;
+}
+
+.movie-card .info h3 { font-size: 0.95rem; }
+.movie-card .info p { color: #f5c518; font-size: 0.85rem; margin-top: 4px; }
+
+/* Modal */
+.modal {
+  position: fixed; top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.85);
+  display: flex; align-items: center; justify-content: center;
+  z-index: 999;
+}
+
+.modal.hidden { display: none; }
+
+.modal-content {
+  background: #1a1a1a;
+  border-radius: 12px;
+  padding: 30px;
+  max-width: 600px;
+  width: 90%;
+  position: relative;
+}
+
+.close {
+  position: absolute; top: 15px; right: 20px;
+  font-size: 1.5rem; cursor: pointer; color: #aaa;
+}
+
+.modal-content img { width: 100%; border-radius: 8px; margin-bottom: 15px; }
+
+.modal-content h2 { font-size: 1.5rem; margin-bottom: 8px; }
+.modal-content .rating { color: #f5c518; margin-bottom: 10px; }
+.modal-content .overview { color: #ccc; line-height: 1.6; margin-bottom: 20px; }
+
+.streaming { display: flex; gap: 10px; flex-wrap: wrap; }
+
+.streaming a {
+  background: #e50914;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.streaming a.prime { background: #00a8e0; }
+.streaming a.apple { background: #555; }

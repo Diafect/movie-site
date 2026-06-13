@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MovieSpot</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>🎬 MovieSpot</h1>
+    <p>Discover movies & where to watch them</p>
+    <input type="text" id="searchInput" placeholder="Search a movie..." />
+    <button onclick="searchMovies()">Search</button>
+  </header>
+
+  <section id="trending">
+    <h2>Trending Now</h2>
+    <div class="movie-grid" id="movieGrid"></div>
+  </section>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <span onclick="closeModal()" class="close">✕</span>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
